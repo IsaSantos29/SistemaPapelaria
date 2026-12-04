@@ -16,7 +16,7 @@ Automatizar e centralizar o controle de estoque, cadastro de clientes, fornecedo
 
 ## Modelo do Banco de Dados
 O banco de dados `papelaria_db` possui 14 tabelas normalizadas e 4 relacionamentos muitos-para-muitos (`ItensVenda`, `FornecedorProduto`, `PromocaoProduto` e `ItensPedidoCompra`).
-* A documentação completa (MER e Modelo Físico) encontra-se em `docs/Modelagem.pdf`.
+* A documentação completa (MER e Modelo Físico) encontra-se em `Documentos/Modelagem.pdf`.
 
 ## Passo a Passo para Criação do Banco de Dados
 1. Abra o **MySQL Workbench** e conecte-se ao servidor local.
@@ -26,4 +26,4 @@ O banco de dados `papelaria_db` possui 14 tabelas normalizadas e 4 relacionament
 ## Passo a Passo para Instalação e Execução
 1. Clone este repositório:
    ```bash
-   git clone [https://github.com/SEU-USUARIO/SistemaPapelaria.git](https://github.com/SEU-USUARIO/SistemaPapelaria.git)
+  git clone https://github.com/IsaSantos29/SistemaPapelaria.git
